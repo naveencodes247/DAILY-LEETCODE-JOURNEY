@@ -111,3 +111,15 @@ Programming languages will be reflected through the actual solutions committed t
 </div>
 
 <!-- ================ END OF README ================= -->
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/naveencodes247/DAILY-LEETCODE-JOURNEY/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/naveencodes247/DAILY-LEETCODE-JOURNEY/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
