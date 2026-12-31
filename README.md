@@ -1,118 +1,113 @@
-# 👨‍💻 LeetCode Solutions | My DSA Journey
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-Daily%20Practice-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-Daily%20Practice-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Year-2027-238636?style=for-the-badge](https://img.shields.io/badge/Year-2027-238636?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge](https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge)" />
-\</p>
+<!-- ===================================================== -->
+<!--              LEETCODE SOLUTIONS README                -->
+<!-- ===================================================== -->
 
-\<p align="center">
-&#x20; \<b>Learning • Practising • Improving\</b>
-&#x20; \<br/>
-&#x20; One problem at a time, one day at a time.
-\</p>
+<div align="center">
+
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:161B22,100:238636&height=190&section=header&text=LEETCODE%20SOLUTIONS&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=DATA%20STRUCTURES%20%26%20ALGORITHMS%20%7C%20MY%20CODING%20JOURNEY&descSize=13&descAlignY=65"
+    width="100%"
+    alt="LeetCode Solutions Banner"
+  />
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/2027-Daily%20Practice-238636?style=for-the-badge&logo=leetcode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Focus-DSA-orange?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Status-Learning-blue?style=for-the-badge"/>
+
+  <h3>Learning · Practising · Improving</h3>
+
+</div>
 
 ---
 
 ## 👋 About Me
 
-Hi, I'm **Naveen**, a student passionate about programming, problem-solving, and exploring technology.
+Hi, I'm **Naveen**, a student passionate about programming, problem-solving, and technology.
 
-This repository is a record of my LeetCode journey, where I document the problems I solve while strengthening my understanding of Data Structures and Algorithms.
+This repository documents my LeetCode solutions as I learn and practise Data Structures and Algorithms.
 
-I believe becoming a better programmer is not about solving hundreds of problems overnight. It's about understanding concepts, learning from mistakes, and showing up consistently.
-
-🔗 **Explore my profiles:**
-
-- [LeetCode Profile](https://leetcode.com/u/naveencodes247/)
-- [GitHub Profile](https://github.com/naveencodes247)
-
----
+My focus is on understanding concepts, exploring different approaches, analysing time and space complexity, and improving my programming skills through consistent practice.
 
 ## 🎯 My 2027 Coding Commitment
 
-**January 01, 2027 – December 31, 2027**
+**01 January 2027 – 31 December 2027**
 
-I'm dedicating 2027 to building a strong foundation in Data Structures and Algorithms through consistent daily LeetCode practice.
+I am committing myself to daily LeetCode practice throughout 2027.
 
-My focus is on:
+My objectives:
 
-- Strengthening DSA fundamentals.
-- Improving logical and analytical thinking.
-- Understanding optimal approaches and complexity.
-- Writing clean and efficient code.
-- Learning from incorrect submissions and difficult problems.
-- Maintaining consistency throughout the year.
+- Strengthen Data Structures and Algorithms fundamentals.
+- Improve logical and analytical thinking.
+- Understand efficient problem-solving approaches.
+- Practise time and space complexity analysis.
+- Write clean, readable, and optimized code.
+- Learn from mistakes and continuously improve.
 
-> "Small improvements every day lead to remarkable results over time."
+**365 Days · Daily Practice · Continuous Learning**
 
-**365 Days. Consistent Practice. Continuous Growth.**
+## 📚 DSA Topics
 
----
-
-## 📅 My Daily Coding Journey
-
-This section represents my commitment to practising consistently throughout 2027.
-
-| Period             | Commitment                                    |
-| :----------------- | :-------------------------------------------- |
-| January 2027       | Build consistency and strengthen fundamentals |
-| February – March   | Improve problem-solving patterns              |
-| April – June       | Practise intermediate and advanced DSA        |
-| July – September   | Focus on optimization and complex problems    |
-| October – December | Revision, consistency and overall improvement |
-
-**My rule:** Understand the problem, attempt a solution, learn the optimal approach, and document the experience.
-
----
-
-## 📚 Topics I'm Exploring
-
-| Category               | Topics                                       |
-| :--------------------- | :------------------------------------------- |
-| Fundamentals           | Arrays, Strings, Hashing                     |
-| Problem Patterns       | Two Pointers, Sliding Window, Binary Search  |
-| Linear Data Structures | Linked Lists, Stacks, Queues                 |
-| Algorithms             | Sorting, Searching, Greedy                   |
-| Recursion              | Recursion, Backtracking                      |
-| Non-linear Structures  | Trees, BST, Heaps, Graphs                    |
-| Advanced Concepts      | Dynamic Programming, Tries, Bit Manipulation |
-
----
+| Category | Topics |
+|:---|:---|
+| Fundamentals | Arrays, Strings, Hashing |
+| Problem-Solving Patterns | Two Pointers, Sliding Window |
+| Searching & Sorting | Binary Search, Sorting |
+| Linear Data Structures | Linked Lists, Stacks, Queues |
+| Recursion | Recursion, Backtracking |
+| Trees | Binary Trees, BST, Heaps |
+| Graphs | Graph Traversal, BFS, DFS |
+| Algorithms | Greedy, Dynamic Programming |
+| Advanced Concepts | Tries, Bit Manipulation |
 
 ## 💻 My Solutions
 
-This repository contains my LeetCode submissions, organized according to the structure supported by my LeetCode–GitHub integration.
+This repository contains my LeetCode problem submissions and solutions, maintained through LeetCode–GitHub integration.
 
-Each solution represents an opportunity to understand a new concept, improve an existing approach, or learn something from a mistake.
+Solutions are organized according to the integration's generated folder structure.
 
-Browse the repository to explore my solutions and progress.
+Each submission is part of my learning process, helping me understand problem-solving patterns and improve code quality.
 
----
+## 🛠️ Languages
 
-## 🌱 What I Believe In
+Programming languages will be reflected through the actual solutions committed to this repository.
 
-- Consistency over perfection.
-- Understanding over memorization.
-- Learning over competing.
-- Progress over shortcuts.
-- Writing better code through continuous practice.
+## 📈 Learning Philosophy
 
-I'm here to learn, experiment, make mistakes, and improve every single day.
+- Understand the problem before coding.
+- Focus on logic rather than memorization.
+- Analyse different approaches.
+- Learn from unsuccessful attempts.
+- Improve through consistent practice.
 
 ---
 
 ## 🔗 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://leetcode.com/u/naveencodes247/](https://leetcode.com/u/naveencodes247/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-naveencodes247-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-naveencodes247-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/naveencodes247](https://github.com/naveencodes247)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-naveencodes247-black?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-naveencodes247-black?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<div align="center">
 
----
+  <a href="https://leetcode.com/u/naveencodes247/">
+    <img src="https://img.shields.io/badge/LeetCode-naveencodes247-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
 
-\<p align="center">   \<b>Built with consistency, curiosity, and a commitment to learning.\</b>   \<br/>   \<i>Every problem solved is a step forward.\</i> \</p>
+  <a href="https://github.com/naveencodes247">
+    <img src="https://img.shields.io/badge/GitHub-naveencodes247-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/nvnydv/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <br/><br/>
+
+  <sub>Maintained by Naveen | 2027</sub>
+
+  <br/>
+
+  <b>Every problem is an opportunity to learn.</b>
+
+</div>
+
+<!-- ================ END OF README ================= -->
